@@ -1,0 +1,32 @@
+# Build directories
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# IDE files
+.vscode/
+.idea/
+*.pro.user
+*.pro.user.*
+CMakeUserPresets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
